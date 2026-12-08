@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conexão iGreen | Economize na Conta de Luz sem Obras e sem Investimento</title>
+    <meta name="description" content="Reduza sua conta de energia elétrica todos os meses com energia solar limpa e renovável, sem instalar placas e sem investimento inicial. Cadastre-se agora.">
+    
+    <!-- Google Fonts: Plus Jakarta Sans e Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Configuração personalizada do Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        neon: {
+                            DEFAULT: '#00FF00',
+                            hover: '#00DF00',
+                        },
+                        forest: {
+                            950: '#0B1912',
+                            900: '#10261B',
+                            800: '#173727',
+                            700: '#1F4B35',
+                        }
+                    },
+                    boxShadow: {
+                        'neon': '0 10px 30px -5px rgba(0, 255, 0, 0.35)',
+                        'neon-lg': '0 16px 40px -6px rgba(0, 255, 0, 0.45)',
+                        'card': '0 24px 48px -12px rgba(11, 25, 18, 0.12)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Estilização customizada do Slider (Range Input) */
+        input[type=range] {
+            -webkit-appearance: none;
+            appearance: none;
+            background: transparent;
+            cursor: pointer;
+        }
+        
+        input[type=range]::-webkit-slider-runnable-track {
+            height: 10px;
+            border-radius: 999px;
+            background: #E2E8F0;
+        }
+        
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            margin-top: -7px;
+            background-color: #00FF00;
+            border: 4px solid #0B1912;
+            height: 24px;
+            width: 24px;
+            border-radius: 50%;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+            transition: transform 0.15s ease, background-color 0.15s ease;
+        }
+
+        input[type=range]::-webkit-slider-thumb:hover {
+            transform: scale(1.15);
+            background-color: #00DF00;
+        }
+
+        input[type=range]::-moz-range-track {
+            height: 10px;
+            border-radius: 999px;
+            background: #E2E8F0;
+        }
+
+        input[type=range]::-moz-range-thumb {
+            background-color: #00FF00;
+            border: 4px solid #0B1912;
+            height: 24px;
+            width: 24px;
+            border-radius: 50%;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+            transition: transform 0.15s ease, background-color 0.15s ease;
+        }
+
+        /* Animação suave para acordeão FAQ */
+        .faq-content {
+            display: grid;
+            grid-template-rows: 0fr;
+            transition: grid-template-rows 0.3s ease-out;
+        }
+        .faq-item.active .faq-content {
+            grid-template-rows: 1fr;
+        }
+        .faq-inner {
+            overflow: hidden;
+        }
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+
+        /* Padrão sutil de grade para fundo escuro */
+        .bg-grid-pattern {
+            background-image: radial-gradient(rgba(0, 255, 0, 0.12) 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-neon selection:text-forest-950">
+
+    <!-- ==================== CABEÇALHO FIXO ESCURO ==================== -->
+    <header class="sticky top-0 z-50 bg-forest-950/95 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            
+            <!-- LOGOTIPO OFICIAL IGREEN INTACTO (SEM ALTERAÇÕES) -->
+            <a href="#" class="flex items-center focus:outline-none group" aria-label="iGreen Início">
+                <svg class="h-10 sm:h-11 w-auto transition-transform duration-200 group-hover:scale-[1.02]" viewBox="0 0 650 185" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="igreen">
+                    <!-- Letra 'i' -->
+                    <circle cx="24" cy="22" r="18" fill="#00FF00"/>
+                    <rect x="8" y="54" width="32" height="82" fill="#00FF00"/>
+                    
+                    <!-- Letra 'G' em formato de lâmpada com duas folhas internas -->
+                    <!-- Arco superior e direito do G -->
+                    <path d="M188 33C172 17 149 8 123 8C73 8 44 45 44 86C44 96 46 104 49 110C65 114 78 121 88 129C89 125 91 121 94 117C85 109 80 98 80 85C80 58 98 40 124 40C141 40 155 47 165 59L188 33Z" fill="#00FF00"/>
+                    <!-- Perna inferior do G formando a base da lâmpada -->
+                    <path d="M148 74V112C148 116 145 119 140 121C127 126 117 135 106 142C97 148 86 152 76 154L77 158C105 164 139 160 166 148C176 144 181 139 181 131V74H148Z" fill="#00FF00"/>
+                    <!-- Folha menor esquerda -->
+                    <path d="M40 84C36 105 47 131 74 133C82 134 89 133 93 132C88 117 77 104 62 96C72 104 80 115 85 126C73 110 56 95 40 84Z" fill="#00FF00"/>
+                    <path d="M40 84C58 93 80 99 91 116C84 121 80 127 78 133C51 132 36 110 40 84Z" fill="#00FF00"/>
+                    <!-- Folha maior direita -->
+                    <path d="M143 65C113 79 86 98 83 134C87 121 101 103 121 93C105 105 92 121 86 141C116 135 149 116 143 65Z" fill="#00FF00"/>
+                    <!-- Rosca / Base da lâmpada -->
+                    <rect x="94" y="154" width="54" height="10" rx="5" fill="#00FF00"/>
+                    <rect x="100" y="167" width="42" height="9" rx="4.5" fill="#00FF00"/>
+                    <path d="M107 179H135C138 179 140 181 139 183C138 186 134 187 130 187C128 190 125 192 121 192C117 192 114 190 112 187C108 187 104 186 103 183C102 181 104 179 107 179Z" transform="translate(0, -1)" fill="#00FF00"/>
+                    
+                    <!-- Letra 'r' -->
+                    <path d="M204 54H234V70C241 58 253 51 269 51H276V81H266C245 81 235 91 235 112V136H204V54Z" fill="#00FF00"/>
+                    
+                    <!-- Primeiro 'e' -->
+                    <path d="M337 139C303 139 281 117 281 85C281 53 303 31 336 31C369 31 390 52 390 83C390 87 389.5 91 389 94H312C315 108 325 115 339 115C350 115 358 110 363 103L386 118C376 131 359 139 337 139ZM312 73H360C358 60 349 53 336 53C323 53 314 60 312 73Z" fill="#00FF00"/>
+                    
+                    <!-- Segundo 'e' -->
+                    <path d="M462 139C428 139 406 117 406 85C406 53 428 31 461 31C494 31 515 52 515 83C515 87 514.5 91 514 94H437C440 108 450 115 464 115C475 115 483 110 488 103L511 118C501 131 484 139 462 139ZM437 73H485C483 60 474 53 461 53C448 53 439 60 437 73Z" fill="#00FF00"/>
+                    
+                    <!-- Letra 'n' -->
+                    <path d="M534 54H564V67C571 57 583 51 598 51C624 51 640 68 640 95V136H609V99C609 84 601 76 588 76C574 76 565 85 565 100V136H534V54Z" fill="#00FF00"/>
+                </svg>
+            </a>
+
+            <!-- Navegação Desktop -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+                <a href="#como-funciona" class="hover:text-neon transition-colors">Como Funciona</a>
+                <a href="#simulador" class="hover:text-neon transition-colors">Simulador</a>
+                <a href="#beneficios" class="hover:text-neon transition-colors">Benefícios</a>
+                <a href="#faq" class="hover:text-neon transition-colors">Dúvidas</a>
+            </nav>
+
+            <!-- Botão Principal no Topo -->
+            <div class="flex items-center gap-3">
+                <a href="https://green.igreenenergy.com.br/autoconexao/?id=177011&desc=min" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-neon hover:bg-neon-hover text-forest-950 font-display font-extrabold text-xs sm:text-sm px-5 sm:px-6 py-3 rounded-xl shadow-neon transition-all duration-200 hover:-translate-y-0.5 tracking-wide">
+                    <span>CADASTRE-SE</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="relative bg-forest-950 bg-grid-pattern text-white overflow-hidden pt-12 pb-20 lg:pt-20 lg:pb-28">
+        <!-- Efeitos de luz ambiente -->
+        <div class="absolute -top-24 -left-24 w-96 h-96 bg-neon/15 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 right-0 w-[30rem] h-[30rem] bg-neon/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+                
+                <!-- Coluna Esquerda: Proposta de Valor -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-neon/30 text-neon text-xs sm:text-sm font-semibold mb-6">
+                        <span class="w-2 h-2 rounded-full bg-neon animate-ping"></span>
+                        <span>Energia Solar por Assinatura • Sem Obras e Sem Investimento</span>
+                    </div>
+
+                    <h1 class="font-display text-3xl sm:text-5xl lg:text-[3.4rem] font-extrabold leading-[1.12] tracking-tight mb-6">
+                        Economize na sua conta de luz <span class="text-neon">todos os meses</span> com energia limpa.
+                    </h1>
+
+                    <p class="text-slate-300 text-base sm:text-lg lg:text-xl leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-8">
+                        Conecte sua residência ou empresa às usinas solares da <strong>Conexão iGreen</strong>. Você não instala placas, não faz obras e começa a economizar direto na fatura.
+                    </p>
+
+                    <!-- CTAs Principais -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-10">
+                        <a href="https://green.igreenenergy.com.br/autoconexao/?id=177011&desc=min" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-neon hover:bg-neon-hover text-forest-950 font-display font-extrabold text-base sm:text-lg px-8 py-4 rounded-2xl shadow-neon-lg transition-all duration-200 hover:-translate-y-0.5 tracking-wide">
+                            <span>CADASTRE-SE</span>
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                            </svg>
+                        </a>
+
+                        <a href="#simulador" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/15 border border-white/15 text-white font-semibold text-base sm:text-lg px-7 py-4 rounded-2xl transition-all">
+                            <svg class="w-5 h-5 text-neon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                            </svg>
+                            <span>Simular Economia</span>
+                        </a>
+                    </div>
+
+                    <!-- Selos de Confiança -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/10 max-w-xl mx-auto lg:mx-0">
+                        <div>
+                            <p class="font-display font-extrabold text-xl sm:text-2xl text-neon">R$ 0,00</p>
+                            <p class="text-xs sm:text-sm text-slate-400">Taxa de adesão ou obra</p>
+                        </div>
+                        <div>
+                            <p class="font-display font-extrabold text-xl sm:text-2xl text-white">100% Digital</p>
+                            <p class="text-xs sm:text-sm text-slate-400">Cadastro em 2 minutos</p>
+                        </div>
+                        <div>
+                            <p class="font-display font-extrabold text-xl sm:text-2xl text-neon">Lei 14.300</p>
+                            <p class="text-xs sm:text-sm text-slate-400">Regulamentado ANEEL</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Coluna Direita: Card Visual Comparativo -->
+                <div class="lg:col-span-5">
+                    <div class="bg-forest-900/90 backdrop-blur-xl border border-white/15 rounded-3xl p-6 sm:p-8 shadow-2xl relative">
+                        <div class="flex items-center justify-between mb-6">
+                            <div>
+                                <span class="text-xs uppercase tracking-wider text-neon font-bold">Comparativo Real</span>
+                                <h2 class="font-display text-xl font-bold text-white mt-0.5">Sua Conta de Energia</h2>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-neon/15 text-neon text-xs font-bold">
+                                Sem Placas no Telhado
+                            </span>
+                        </div>
+
+                        <!-- Antes -->
+                        <div class="bg-forest-950/80 border border-white/10 rounded-2xl p-4 mb-4">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-sm text-slate-400 font-medium">Sem Conexão iGreen (Tarifa Comum)</span>
+                                <span class="text-xs font-semibold text-red-400 bg-red-500/10 px-2.5 py-0.5 rounded-full">100% do valor</span>
+                            </div>
+                            <div class="flex items-baseline justify-between">
+                                <span class="text-2xl font-display font-bold text-slate-300 line-through">R$ 600,00 / mês</span>
+                                <span class="text-xs text-slate-500">R$ 7.200/ano</span>
+                            </div>
+                        </div>
+
+                        <!-- Seta de redução -->
+                        <div class="flex justify-center -my-2 relative z-10">
+                            <div class="bg-neon text-forest-950 rounded-full p-2 shadow-neon">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- Depois -->
+                        <div class="bg-gradient-to-br from-forest-800 to-forest-950 border-2 border-neon/60 rounded-2xl p-5 mt-2 mb-6">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-sm text-white font-semibold">Com Conexão iGreen</span>
+                                <span class="text-xs font-extrabold text-forest-950 bg-neon px-2.5 py-0.5 rounded-full">Desconto Mensal</span>
+                            </div>
+                            <div class="flex items-baseline justify-between mb-3">
+                                <span class="text-3xl font-display font-extrabold text-neon">R$ 510,00 / mês</span>
+                                <span class="text-sm font-semibold text-emerald-300">Economia de R$ 1.080/ano*</span>
+                            </div>
+                            <p class="text-xs text-slate-300 flex items-center gap-1.5">
+                                <svg class="w-4 h-4 text-neon shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                </svg>
+                                <span>Inclui acesso gratuito ao clube de descontos <strong>iGreen Club</strong></span>
+                            </p>
+                        </div>
+
+                        <a href="https://green.igreenenergy.com.br/autoconexao/?id=177011&desc=min" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-neon hover:bg-neon-hover text-forest-950 font-display font-extrabold text-base py-3.5 px-6 rounded-xl shadow-neon transition-all">
+                            <span>CADASTRE-SE</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== COMO FUNCIONA ==================== -->
+    <section id="como-funciona" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-forest-950 text-neon text-xs font-bold uppercase tracking-wider mb-3">
+                    Simples, Legal e Transparente
+                </span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-forest-950 mb-4">
+                    Como funciona a Conexão iGreen?
+                </h2>
+                <p class="text-slate-600 text-base sm:text-lg">
+                    Através da Geração Compartilhada regulamentada pela ANEEL, você recebe créditos de energia limpa direto na sua distribuidora local.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Passo 1 -->
+                <div class="bg-slate-50 border border-slate-200/80 rounded-3xl p-8 relative hover:border-forest-800/40 transition-all shadow-sm">
+                    <div class="w-14 h-14 rounded-2xl bg-forest-950 text-neon font-display font-extrabold text-2xl flex items-center justify-center mb-6 shadow-md">
+                        1
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-forest-950 mb-3">
+                        Cadastre-se online em 2 minutos
+                    </h3>
+                    <p class="text-slate-600 leading-relaxed">
+                        Clique em <strong>CADASTRE-SE</strong>, informe seus dados básicos e envie uma foto ou PDF da sua conta de energia recente. Tudo 100% digital e sem burocracia.
+                    </p>
+                </div>
+
+                <!-- Passo 2 -->
+                <div class="bg-slate-50 border border-slate-200/80 rounded-3xl p-8 relative hover:border-forest-800/40 transition-all shadow-sm">
+                    <div class="w-14 h-14 rounded-2xl bg-forest-950 text-neon font-display font-extrabold text-2xl flex items-center justify-center mb-6 shadow-md">
+                        2
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-forest-950 mb-3">
+                        Usinas solares geram seus créditos
+                    </h3>
+                    <p class="text-slate-600 leading-relaxed">
+                        Nossas fazendas solares injetam energia limpa na rede da sua distribuidora. A energia continua chegando normalmente pelos mesmos fios, sem nenhuma obra no seu imóvel.
+                    </p>
+                </div>
+
+                <!-- Passo 3 -->
+                <div class="bg-slate-50 border border-slate-200/80 rounded-3xl p-8 relative hover:border-forest-800/40 transition-all shadow-sm">
+                    <div class="w-14 h-14 rounded-2xl bg-forest-950 text-neon font-display font-extrabold text-2xl flex items-center justify-center mb-6 shadow-md">
+                        3
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-forest-950 mb-3">
+                        Você economiza todos os meses
+                    </h3>
+                    <p class="text-slate-600 leading-relaxed">
+                        Os créditos abatem o consumo na conta da distribuidora e você paga o boleto da iGreen com desconto garantido, além de aproveitar benefícios exclusivos no iGreen Club.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CALCULADORA INTERATIVA ==================== -->
+    <section id="simulador" class="py-20 bg-slate-100 border-y border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-neon/20 text-forest-950 text-xs font-bold uppercase tracking-wider mb-3">
+                    Simulador em Tempo Real
+                </span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-forest-950 mb-4">
+                    Calcule quanto você pode economizar
+                </h2>
+                <p class="text-slate-600 text-base sm:text-lg">
+                    Arraste a barra ou digite o valor médio da sua fatura mensal de energia elétrica.
+                </p>
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-card border border-slate-200/80 overflow-hidden">
+                <div class="grid lg:grid-cols-12">
+                    
+                    <!-- Controles da Calculadora -->
+                    <div class="lg:col-span-7 p-6 sm:p-10 flex flex-col justify-between">
+                        <div>
+                            <div class="mb-8">
+                                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                                    <label for="billInput" class="font-display font-bold text-forest-950 text-base sm:text-lg">
+                                        Valor médio da sua conta de luz:
+                                    </label>
+                                    <div class="relative flex items-center">
+                                        <span class="absolute left-3.5 text-slate-500 font-bold">R$</span>
+                                        <input type="text" inputmode="decimal" id="billInput" value="500,00" placeholder="0,00"
+                                            class="w-40 pl-10 pr-3 py-2 bg-slate-50 border-2 border-slate-200 focus:border-forest-950 rounded-xl font-display font-extrabold text-lg text-forest-950 text-right focus:outline-none">
+                                    </div>
+                                </div>
+
+                                <input type="range" id="billSlider" min="150" max="5000" step="10" value="500" class="w-full my-3">
+                                
+                                <div class="flex justify-between text-xs font-medium text-slate-400">
+                                    <span>R$ 150</span>
+                                    <span>R$ 1.500</span>
+                                    <span>R$ 3.000</span>
+                                    <span>R$ 5.000</span>
+                                </div>
+                            </div>
+
+                            <!-- Resumo do Novo Valor Estimado da Fatura -->
+                            <div class="mb-6 bg-slate-50 border border-slate-200 rounded-2xl p-5 flex flex-wrap items-center justify-between gap-4">
+                                <div>
+                                    <span class="block text-xs font-semibold uppercase tracking-wider text-slate-500">Valor atual da conta</span>
+                                    <span id="currentBillDisplay" class="font-display font-bold text-slate-400 line-through text-base sm:text-lg">R$ 500,00</span>
+                                </div>
+                                <div class="text-right">
+                                    <div class="flex items-center justify-end gap-2 mb-0.5">
+                                        <span class="block text-xs font-semibold uppercase tracking-wider text-forest-950">Nova fatura estimada</span>
+                                        <span id="discountBadge" class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-neon text-forest-950">
+                                            10% OFF
+                                        </span>
+                                    </div>
+                                    <span id="newBillDisplay" class="font-display font-extrabold text-forest-950 text-xl sm:text-2xl">R$ 450,00</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200/70 text-xs text-slate-500 leading-relaxed">
+                            * Valores estimados para simulação com base na redução de 10% sobre o consumo compensável. A economia exata varia conforme a distribuidora local, tarifa vigente, impostos e bandeira tarifária.
+                        </div>
+                    </div>
+
+                    <!-- Resultado da Simulação -->
+                    <div class="lg:col-span-5 bg-forest-950 text-white p-6 sm:p-10 flex flex-col justify-between">
+                        <div>
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                                <span class="inline-block px-3 py-1 rounded-full bg-neon/15 text-neon text-xs font-bold uppercase tracking-wider">
+                                    Resultado Estimado
+                                </span>
+                                <span id="discountPill" class="inline-block px-3 py-1 rounded-full bg-neon text-forest-950 text-xs font-extrabold">
+                                    10% de economia aplicada
+                                </span>
+                            </div>
+
+                            <div class="mb-6 pb-6 border-b border-white/10">
+                                <p class="text-slate-400 text-sm mb-1">Economia mensal aproximada</p>
+                                <p id="monthlySavings" class="font-display text-3xl sm:text-4xl font-extrabold text-neon">
+                                    R$ 50,00
+                                </p>
+                            </div>
+
+                            <div class="mb-6 pb-6 border-b border-white/10">
+                                <p class="text-slate-400 text-sm mb-1">Economia acumulada em 1 ano</p>
+                                <p id="annualSavings" class="font-display text-2xl sm:text-3xl font-extrabold text-white">
+                                    R$ 600,00
+                                </p>
+                            </div>
+
+                            <div class="mb-8">
+                                <p class="text-slate-400 text-sm mb-1">Economia projetada em 5 anos</p>
+                                <p id="fiveYearSavings" class="font-display text-xl font-bold text-emerald-300">
+                                    R$ 3.000,00
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="space-y-3">
+                            <a href="https://green.igreenenergy.com.br/autoconexao/?id=177011&desc=min" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-neon hover:bg-neon-hover text-forest-950 font-display font-extrabold text-base py-4 px-6 rounded-xl shadow-neon transition-all">
+                                <span>CADASTRE-SE</span>
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                                </svg>
+                            </a>
+                            <button type="button" id="applyToFormBtn" class="w-full text-center text-xs text-slate-300 hover:text-neon underline transition-colors py-1">
+                                Ou enviar este valor para falar com consultor no WhatsApp
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== BENEFÍCIOS E IGREEN CLUB ==================== -->
+    <section id="beneficios" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-forest-950 text-neon text-xs font-bold uppercase tracking-wider mb-3">
+                    Vantagens Exclusivas
+                </span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-forest-950 mb-4">
+                    Muito mais que desconto na conta de luz
+                </h2>
+                <p class="text-slate-600 text-base sm:text-lg">
+                    Ao conectar sua unidade consumidora à iGreen, você reduz custos fixos e ganha acesso a um ecossistema completo de benefícios.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                <!-- Benefício 1 -->
+                <div class="p-7 rounded-3xl border border-slate-200 bg-slate-50/60 hover:bg-white hover:shadow-card transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-neon/20 text-forest-950 flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-display text-lg font-bold text-forest-950 mb-2">Zero Investimento Inicial</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Você não gasta dezenas de milhares de reais comprando painéis solares nem paga taxa de adesão para entrar.
+                    </p>
+                </div>
+
+                <!-- Benefício 2 -->
+                <div class="p-7 rounded-3xl border border-slate-200 bg-slate-50/60 hover:bg-white hover:shadow-card transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-neon/20 text-forest-950 flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-display text-lg font-bold text-forest-950 mb-2">Ideal para Imóvel Alugado</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Mora de aluguel ou em apartamento? Sem problema! Como não há instalação física, você economiza onde estiver.
+                    </p>
+                </div>
+
+                <!-- Benefício 3 -->
+                <div class="p-7 rounded-3xl border border-slate-200 bg-slate-50/60 hover:bg-white hover:shadow-card transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-neon/20 text-forest-950 flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-display text-lg font-bold text-forest-950 mb-2">iGreen Club Incluso</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Acesso gratuito a um clube de vantagens com descontos reais em mais de 30.000 estabelecimentos, farmácias, lojas e cinemas.
+                    </p>
+                </div>
+
+                <!-- Benefício 4 -->
+                <div class="p-7 rounded-3xl border border-slate-200 bg-slate-50/60 hover:bg-white hover:shadow-card transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-neon/20 text-forest-950 flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-display text-lg font-bold text-forest-950 mb-2">Energia 100% Limpa e Renovável</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Contribua diretamente para a redução da emissão de CO₂ e incentive a geração sustentável de energia no Brasil.
+                    </p>
+                </div>
+
+                <!-- Benefício 5 -->
+                <div class="p-7 rounded-3xl border border-slate-200 bg-slate-50/60 hover:bg-white hover:shadow-card transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-neon/20 text-forest-950 flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-display text-lg font-bold text-forest-950 mb-2">Sem Fidelidade Abusiva</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Transparência total no contrato. Caso queira cancelar futuramente, basta solicitar com aviso prévio previsto em contrato.
+                    </p>
+                </div>
+
+                <!-- Benefício 6 -->
+                <div class="p-7 rounded-3xl border border-slate-200 bg-slate-50/60 hover:bg-white hover:shadow-card transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-neon/20 text-forest-950 flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-display text-lg font-bold text-forest-950 mb-2">Residências e Empresas</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Atendemos clientes CPF (casas e apartamentos) e CNPJ (comércios, clínicas, escritórios, mercados e indústrias).
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== BANNER DE DESTAQUE AUTOCONEXÃO ==================== -->
+    <section class="py-16 bg-forest-950 bg-grid-pattern text-white relative overflow-hidden">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <span class="inline-block px-4 py-1.5 rounded-full bg-neon/15 border border-neon/30 text-neon text-xs font-bold uppercase tracking-wider mb-4">
+                Adesão Imediata Online
+            </span>
+            <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold mb-5">
+                Faça sua adesão online <span class="text-neon">agora mesmo</span>
+            </h2>
+            <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto mb-8">
+                Tenha sua última conta de luz em mãos, clique no botão abaixo e conclua sua solicitação diretamente no portal oficial de autoconexão.
+            </p>
+            <a href="https://green.igreenenergy.com.br/autoconexao/?id=177011&desc=min" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-3 bg-neon hover:bg-neon-hover text-forest-950 font-display font-extrabold text-lg sm:text-xl px-10 py-5 rounded-2xl shadow-neon-lg transition-all duration-200 hover:-translate-y-1 tracking-wide">
+                <span>CADASTRE-SE</span>
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- ==================== ATENDIMENTO / FORMULÁRIO WHATSAPP ==================== -->
+    <section id="contato" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10 items-stretch">
+                
+                <!-- Coluna Esquerda: Opção Direta CADASTRE-SE + WhatsApp Direto -->
+                <div class="lg:col-span-5 bg-forest-950 text-white rounded-3xl p-8 sm:p-10 flex flex-col justify-between shadow-xl">
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-neon/15 text-neon text-xs font-bold uppercase tracking-wider mb-4">
+                            Escolha como prefere avançar
+                        </span>
+                        <h2 class="font-display text-2xl sm:text-3xl font-extrabold mb-4">
+                            Ativação rápida ou suporte personalizado
+                        </h2>
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-8">
+                            Você pode realizar seu cadastro imediatamente pelo link oficial ou tirar suas dúvidas diretamente com nosso atendimento no WhatsApp.
+                        </p>
+
+                        <!-- Box Cadastro Direto -->
+                        <div class="bg-forest-900 border border-neon/40 rounded-2xl p-5 mb-6">
+                            <h3 class="font-display font-bold text-white text-base mb-1">1. Cadastro Online Direto</h3>
+                            <p class="text-xs text-slate-300 mb-4">Preencha seus dados no portal oficial em menos de 2 minutos.</p>
+                            <a href="https://green.igreenenergy.com.br/autoconexao/?id=177011&desc=min" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-neon hover:bg-neon-hover text-forest-950 font-display font-extrabold text-sm py-3.5 px-5 rounded-xl shadow-neon transition-all">
+                                <span>CADASTRE-SE</span>
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+                                </svg>
+                            </a>
+                        </div>
+
+                        <!-- Box WhatsApp Direto -->
+                        <div class="bg-forest-900/70 border border-white/10 rounded-2xl p-5">
+                            <h3 class="font-display font-bold text-white text-base mb-1">2. Atendimento pelo WhatsApp</h3>
+                            <p class="text-xs text-slate-300 mb-3">Fale agora com um consultor autorizado iGreen:</p>
+                            <a href="https://wa.me/5561992226076?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20a%20Conex%C3%A3o%20iGreen%20e%20economizar%20na%20minha%20conta%20de%20luz." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-neon hover:underline font-display font-bold text-base">
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                                    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                                </svg>
+                                <span>(61) 99222-6076</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <p class="text-xs text-slate-400 mt-6">
+                        Atendimento rápido de segunda a sábado. Sem compromisso.
+                    </p>
+                </div>
+
+                <!-- Coluna Direita: Formulário de Simulação Integrado ao WhatsApp -->
+                <div class="lg:col-span-7 bg-white rounded-3xl p-8 sm:p-10 border border-slate-200 shadow-card">
+                    <h3 class="font-display text-2xl font-extrabold text-forest-950 mb-2">
+                        Fale com um Consultor no WhatsApp
+                    </h3>
+                    <p class="text-slate-600 text-sm mb-6">
+                        Preencha os campos abaixo para iniciar seu atendimento personalizado com a estimativa da sua conta já calculada.
+                    </p>
+
+                    <!-- Mensagem de feedback -->
+                    <div id="formAlert" class="hidden mb-5 p-4 rounded-xl text-sm font-medium"></div>
+
+                    <form id="whatsappForm" class="space-y-4" novalidate>
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="clientName" class="block text-sm font-semibold text-slate-700 mb-1.5">Seu Nome Completo *</label>
+                                <input type="text" id="clientName" required placeholder="Ex: João Silva"
+                                    class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-forest-950 focus:ring-2 focus:ring-neon/40 focus:outline-none text-slate-800">
+                            </div>
+                            <div>
+                                <label for="clientPhone" class="block text-sm font-semibold text-slate-700 mb-1.5">Seu WhatsApp *</label>
+                                <input type="tel" id="clientPhone" required placeholder="(61) 99999-9999" maxlength="15"
+                                    class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-forest-950 focus:ring-2 focus:ring-neon/40 focus:outline-none text-slate-800">
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="clientCity" class="block text-sm font-semibold text-slate-700 mb-1.5">Cidade / Estado *</label>
+                                <input type="text" id="clientCity" required placeholder="Ex: Brasília - DF"
+                                    class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-forest-950 focus:ring-2 focus:ring-neon/40 focus:outline-none text-slate-800">
+                            </div>
+                            <div>
+                                <label for="clientBill" class="block text-sm font-semibold text-slate-700 mb-1.5">Valor Médio da Conta (R$) *</label>
+                                <input type="number" id="clientBill" required min="100" value="500" placeholder="Ex: 500"
+                                    class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-forest-950 focus:ring-2 focus:ring-neon/40 focus:outline-none text-slate-800">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="clientType" class="block text-sm font-semibold text-slate-700 mb-1.5">Tipo de Imóvel</label>
+                            <select id="clientType" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-forest-950 focus:ring-2 focus:ring-neon/40 focus:outline-none text-slate-800 bg-white">
+                                <option value="Residencial (Casa / Apartamento)">Residencial (Casa / Apartamento)</option>
+                                <option value="Comercial / Empresa (CNPJ)">Comercial / Empresa (CNPJ)</option>
+                                <option value="Rural / Condomínio">Rural / Condomínio</option>
+                            </select>
+                        </div>
+
+                        <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                            <button type="submit" class="flex-1 inline-flex items-center justify-center gap-2.5 bg-forest-950 hover:bg-forest-800 text-neon font-display font-extrabold text-base py-4 px-6 rounded-xl shadow-lg transition-all">
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                                    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                                </svg>
+                                <span>Enviar para WhatsApp</span>
+                            </button>
+
+                            <a href="https://green.igreenenergy.com.br/autoconexao/?id=177011&desc=min" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-neon hover:bg-neon-hover text-forest-950 font-display font-extrabold text-base py-4 px-6 rounded-xl shadow-neon transition-all">
+                                <span>CADASTRE-SE</span>
+                            </a>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PERGUNTAS FREQUENTES (FAQ) ==================== -->
+    <section id="faq" class="py-20 bg-white border-t border-slate-200/80">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-14">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-forest-950 text-neon text-xs font-bold uppercase tracking-wider mb-3">
+                    Tire suas Dúvidas
+                </span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-forest-950">
+                    Perguntas Frequentes
+                </h2>
+            </div>
+
+            <div class="space-y-4" id="faqAccordion">
+                <!-- Pergunta 1 -->
+                <div class="faq-item border border-slate-200 rounded-2xl bg-slate-50/50 overflow-hidden">
+                    <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-display font-bold text-forest-950 text-base sm:text-lg hover:bg-slate-100/70 transition-colors">
+                        <span>Preciso instalar placas solares ou trocar o relógio de luz?</span>
+                        <svg class="faq-icon w-5 h-5 text-forest-950 shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <div class="px-6 pb-5 text-slate-600 text-sm sm:text-base leading-relaxed border-t border-slate-200/60 pt-3">
+                                Não! Você não precisa fazer nenhuma obra, não instala placas no telhado e não troca o medidor. A energia gerada pelas usinas solares da iGreen é injetada diretamente na rede da sua distribuidora e compensada como créditos na sua conta.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pergunta 2 -->
+                <div class="faq-item border border-slate-200 rounded-2xl bg-slate-50/50 overflow-hidden">
+                    <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-display font-bold text-forest-950 text-base sm:text-lg hover:bg-slate-100/70 transition-colors">
+                        <span>Moro em imóvel alugado ou apartamento. Posso participar?</span>
+                        <svg class="faq-icon w-5 h-5 text-forest-950 shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <div class="px-6 pb-5 text-slate-600 text-sm sm:text-base leading-relaxed border-t border-slate-200/60 pt-3">
+                                Sim! Como o benefício é vinculado à titularidade da conta de energia (CPF ou CNPJ), qualquer residência, apartamento, imóvel alugado ou comércio atendido nas áreas de cobertura pode aderir. Se você mudar de endereço, pode transferir o benefício.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pergunta 3 -->
+                <div class="faq-item border border-slate-200 rounded-2xl bg-slate-50/50 overflow-hidden">
+                    <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-display font-bold text-forest-950 text-base sm:text-lg hover:bg-slate-100/70 transition-colors">
+                        <span>Como funciona o pagamento após a ativação?</span>
+                        <svg class="faq-icon w-5 h-5 text-forest-950 shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <div class="px-6 pb-5 text-slate-600 text-sm sm:text-base leading-relaxed border-t border-slate-200/60 pt-3">
+                                Na fatura da sua distribuidora virão apenas os encargos mínimos obrigatórios por lei (como taxa de disponibilidade e iluminação pública), enquanto a energia compensada será cobrada no boleto da iGreen já com o desconto aplicado. A soma das duas faturas será menor do que você pagava antes.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pergunta 4 -->
+                <div class="faq-item border border-slate-200 rounded-2xl bg-slate-50/50 overflow-hidden">
+                    <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-display font-bold text-forest-950 text-base sm:text-lg hover:bg-slate-100/70 transition-colors">
+                        <span>A Conexão iGreen é regulamentada por lei?</span>
+                        <svg class="faq-icon w-5 h-5 text-forest-950 shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <div class="px-6 pb-5 text-slate-600 text-sm sm:text-base leading-relaxed border-t border-slate-200/60 pt-3">
+                                Sim, 100% legal e regulamentada pela ANEEL (Agência Nacional de Energia Elétrica) através da Resolução Normativa 482/2012, atualizada pela 687/2015 e pelo Marco Legal da Geração Distribuída (Lei nº 14.300/2022).
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== RODAPÉ ESCURO ==================== -->
+    <footer class="bg-forest-950 text-slate-400 border-t border-white/10 pt-14 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-12 gap-10 pb-10 border-b border-white/10 items-start">
+                
+                <!-- Logo Oficial Intacto + Descrição -->
+                <div class="md:col-span-5">
+                    <a href="#" class="inline-block mb-4" aria-label="iGreen Início">
+                        <svg class="h-10 w-auto" viewBox="0 0 650 185" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="igreen">
+                            <circle cx="24" cy="22" r="18" fill="#00FF00"/>
+                            <rect x="8" y="54" width="32" height="82" fill="#00FF00"/>
+                            <path d="M188 33C172 17 149 8 123 8C73 8 44 45 44 86C44 96 46 104 49 110C65 114 78 121 88 129C89 125 91 121 94 117C85 109 80 98 80 85C80 58 98 40 124 40C141 40 155 47 165 59L188 33Z" fill="#00FF00"/>
+                            <path d="M148 74V112C148 116 145 119 140 121C127 126 117 135 106 142C97 148 86 152 76 154L77 158C105 164 139 160 166 148C176 144 181 139 181 131V74H148Z" fill="#00FF00"/>
+                            <path d="M40 84C36 105 47 131 74 133C82 134 89 133 93 132C88 117 77 104 62 96C72 104 80 115 85 126C73 110 56 95 40 84Z" fill="#00FF00"/>
+                            <path d="M40 84C58 93 80 99 91 116C84 121 80 127 78 133C51 132 36 110 40 84Z" fill="#00FF00"/>
+                            <path d="M143 65C113 79 86 98 83 134C87 121 101 103 121 93C105 105 92 121 86 141C116 135 149 116 143 65Z" fill="#00FF00"/>
+                            <rect x="94" y="154" width="54" height="10" rx="5" fill="#00FF00"/>
+                            <rect x="100" y="167" width="42" height="9" rx="4.5" fill="#00FF00"/>
+                            <path d="M107 179H135C138 179 140 181 139 183C138 186 134 187 130 187C128 190 125 192 121 192C117 192 114 190 112 187C108 187 104 186 103 183C102 181 104 179 107 179Z" transform="translate(0, -1)" fill="#00FF00"/>
+                            <path d="M204 54H234V70C241 58 253 51 269 51H276V81H266C245 81 235 91 235 112V136H204V54Z" fill="#00FF00"/>
+                            <path d="M337 139C303 139 281 117 281 85C281 53 303 31 336 31C369 31 390 52 390 83C390 87 389.5 91 389 94H312C315 108 325 115 339 115C350 115 358 110 363 103L386 118C376 131 359 139 337 139ZM312 73H360C358 60 349 53 336 53C323 53 314 60 312 73Z" fill="#00FF00"/>
+                            <path d="M462 139C428 139 406 117 406 85C406 53 428 31 461 31C494 31 515 52 515 83C515 87 514.5 91 514 94H437C440 108 450 115 464 115C475 115 483 110 488 103L511 118C501 131 484 139 462 139ZM437 73H485C483 60 474 53 461 53C448 53 439 60 437 73Z" fill="#00FF00"/>
+                            <path d="M534 54H564V67C571 57 583 51 598 51C624 51 640 68 640 95V136H609V99C609 84 601 76 588 76C574 76 565 85 565 100V136H534V54Z" fill="#00FF00"/>
+                        </svg>
+                    </a>
+                    <p class="text-sm text-slate-400 leading-relaxed max-w-sm">
+                        Soluções em energia limpa e compartilhada para residências e empresas economizarem todos os meses sem investimento e sem obras.
+                    </p>
+                </div>
+
+                <!-- Links Rápidos -->
+                <div class="md:col-span-3">
+                    <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Navegação</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#como-funciona" class="hover:text-neon transition-colors">Como Funciona</a></li>
+                        <li><a href="#simulador" class="hover:text-neon transition-colors">Simulador de Economia</a></li>
+                        <li><a href="#beneficios" class="hover:text-neon transition-colors">Benefícios e iGreen Club</a></li>
+                        <li><a href="#faq" class="hover:text-neon transition-colors">Perguntas Frequentes</a></li>
+                    </ul>
+                </div>
+
+                <!-- Ação Rápida -->
+                <div class="md:col-span-4">
+                    <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Comece Agora</h4>
+                    <p class="text-sm text-slate-400 mb-4">
+                        Faça seu cadastro online ou fale diretamente pelo WhatsApp:
+                    </p>
+                    <div class="flex flex-wrap gap-3">
+                        <a href="https://green.igreenenergy.com.br/autoconexao/?id=177011&desc=min" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-neon hover:bg-neon-hover text-forest-950 font-display font-extrabold text-xs px-5 py-3 rounded-xl shadow-neon transition-all">
+                            CADASTRE-SE
+                        </a>
+                        <a href="https://wa.me/5561992226076" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center border border-white/20 hover:border-neon text-white hover:text-neon font-semibold text-xs px-4 py-3 rounded-xl transition-all">
+                            WhatsApp (61) 99222-6076
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Aviso Legal -->
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <p>
+                    * A economia na fatura de energia pode variar conforme a distribuidora local, bandeira tarifária vigente, tributação estadual e regras da Lei 14.300/2022.
+                </p>
+                <p class="shrink-0">
+                    © 2026 Conexão iGreen • Todos os direitos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== BOTÃO FLUTUANTE WHATSAPP ==================== -->
+    <a href="https://wa.me/5561992226076?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20a%20Conex%C3%A3o%20iGreen." target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp"
+        class="fixed bottom-5 right-5 z-50 bg-[#25D366] hover:bg-[#20bd5a] text-white p-3.5 rounded-full shadow-2xl transition-transform duration-200 hover:scale-110 flex items-center justify-center group">
+        <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24">
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+        </svg>
+        <span class="max-w-0 overflow-hidden whitespace-nowrap group-hover:max-w-xs group-hover:ml-2 transition-all duration-300 text-sm font-bold">
+            Falar no WhatsApp
+        </span>
+    </a>
+
+    <!-- ==================== JAVASCRIPT INTERATIVO ==================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Formatação de moeda BRL
+            const formatBRL = (value) => {
+                const safeValue = Number.isFinite(value) && value >= 0 ? value : 0;
+                return safeValue.toLocaleString('pt-BR', {
+                    style: 'currency',
+                    currency: 'BRL'
+                });
+            };
+
+            // Converte qualquer texto digitado (R$, pontos de milhar, vírgula decimal) em número válido
+            const parseCurrencyInput = (rawValue) => {
+                if (typeof rawValue === 'number') return Number.isFinite(rawValue) ? rawValue : 0;
+                if (!rawValue) return 0;
+
+                let cleaned = String(rawValue).replace(/[^\d.,]/g, '').trim();
+                if (!cleaned) return 0;
+
+                // Se houver vírgula e ponto, assume padrão brasileiro (1.250,50)
+                if (cleaned.includes(',') && cleaned.includes('.')) {
+                    cleaned = cleaned.replace(/\./g, '').replace(',', '.');
+                } else if (cleaned.includes(',')) {
+                    // Apenas vírgula decimal (500,50)
+                    cleaned = cleaned.replace(',', '.');
+                } else if ((cleaned.match(/\./g) || []).length > 1) {
+                    // Múltiplos pontos de milhar (1.000.000)
+                    cleaned = cleaned.replace(/\./g, '');
+                }
+
+                const parsed = parseFloat(cleaned);
+                return Number.isFinite(parsed) ? parsed : 0;
+            };
+
+            // Elementos da Calculadora
+            const billSlider = document.getElementById('billSlider');
+            const billInput = document.getElementById('billInput');
+            const currentBillDisplayEl = document.getElementById('currentBillDisplay');
+            const newBillDisplayEl = document.getElementById('newBillDisplay');
+            const discountBadgeEl = document.getElementById('discountBadge');
+            const discountPillEl = document.getElementById('discountPill');
+            const monthlySavingsEl = document.getElementById('monthlySavings');
+            const annualSavingsEl = document.getElementById('annualSavings');
+            const fiveYearSavingsEl = document.getElementById('fiveYearSavings');
+            const applyToFormBtn = document.getElementById('applyToFormBtn');
+            const clientBillInput = document.getElementById('clientBill');
+
+            const DISCOUNT_RATE = 0.10; // 10% de desconto
+
+            function updateCalculator(rawVal) {
+                let amount = parseCurrencyInput(rawVal);
+                if (amount < 0) amount = 0;
+                if (amount > 100000) amount = 100000;
+
+                const monthly = amount * DISCOUNT_RATE;
+                const newBill = Math.max(0, amount - monthly);
+                const annual = monthly * 12;
+                const fiveYears = annual * 5;
+
+                if (currentBillDisplayEl) currentBillDisplayEl.textContent = formatBRL(amount);
+                if (newBillDisplayEl) newBillDisplayEl.textContent = formatBRL(newBill);
+                if (discountBadgeEl) discountBadgeEl.textContent = '10% OFF';
+                if (discountPillEl) discountPillEl.textContent = '10% de economia aplicada';
+                if (monthlySavingsEl) monthlySavingsEl.textContent = formatBRL(monthly);
+                if (annualSavingsEl) annualSavingsEl.textContent = formatBRL(annual);
+                if (fiveYearSavingsEl) fiveYearSavingsEl.textContent = formatBRL(fiveYears);
+            }
+
+            if (billSlider && billInput) {
+                billSlider.addEventListener('input', (e) => {
+                    const numericVal = parseFloat(e.target.value) || 0;
+                    billInput.value = numericVal.toLocaleString('pt-BR', {
+                        minimumFractionDigits: 2,
+                        maximumFractionDigits: 2
+                    });
+                    updateCalculator(numericVal);
+                });
+
+                billInput.addEventListener('input', (e) => {
+                    const numericVal = parseCurrencyInput(e.target.value);
+                    if (numericVal >= 150 && numericVal <= 5000) {
+                        billSlider.value = numericVal;
+                    } else if (numericVal < 150) {
+                        billSlider.value = 150;
+                    } else {
+                        billSlider.value = 5000;
+                    }
+                    updateCalculator(numericVal);
+                });
+
+                billInput.addEventListener('change', (e) => {
+                    const numericVal = parseCurrencyInput(e.target.value);
+                    if (numericVal > 0) {
+                        billInput.value = numericVal.toLocaleString('pt-BR', {
+                            minimumFractionDigits: 2,
+                            maximumFractionDigits: 2
+                        });
+                    }
+                    updateCalculator(numericVal);
+                });
+            }
+
+            // Transferir valor simulado para o formulário
+            if (applyToFormBtn && clientBillInput && billInput) {
+                applyToFormBtn.addEventListener('click', () => {
+                    const numericVal = parseCurrencyInput(billInput.value);
+                    clientBillInput.value = numericVal > 0 ? Math.round(numericVal) : 500;
+                    const contactSection = document.getElementById('contato');
+                    const nameInput = document.getElementById('clientName');
+                    if (contactSection) contactSection.scrollIntoView({ behavior: 'smooth' });
+                    if (nameInput) nameInput.focus();
+                });
+            }
+
+            // Acordeão FAQ
+            const faqItems = document.querySelectorAll('.faq-item');
+            faqItems.forEach((item) => {
+                const trigger = item.querySelector('.faq-trigger');
+                if (trigger) {
+                    trigger.addEventListener('click', () => {
+                        const isActive = item.classList.contains('active');
+                        faqItems.forEach((other) => other.classList.remove('active'));
+                        if (!isActive) {
+                            item.classList.add('active');
+                        }
+                    });
+                }
+            });
+
+            // Máscara de telefone e envio do formulário para WhatsApp
+            const clientPhoneInput = document.getElementById('clientPhone');
+            const whatsappForm = document.getElementById('whatsappForm');
+            const formAlert = document.getElementById('formAlert');
+
+            if (clientPhoneInput) {
+                clientPhoneInput.addEventListener('input', (e) => {
+                    let v = e.target.value.replace(/\D/g, '');
+                    if (v.length > 11) v = v.slice(0, 11);
+                    if (v.length > 6) {
+                        v = `(${v.slice(0, 2)}) ${v.slice(2, 7)}-${v.slice(7)}`;
+                    } else if (v.length > 2) {
+                        v = `(${v.slice(0, 2)}) ${v.slice(2)}`;
+                    } else if (v.length > 0) {
+                        v = `(${v}`;
+                    }
+                    e.target.value = v;
+                });
+            }
+
+            if (whatsappForm) {
+                whatsappForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    const name = document.getElementById('clientName').value.trim();
+                    const phone = clientPhoneInput ? clientPhoneInput.value.trim() : '';
+                    const city = document.getElementById('clientCity').value.trim();
+                    const type = document.getElementById('clientType').value;
+                    const bill = parseCurrencyInput(clientBillInput ? clientBillInput.value : 0);
+
+                    if (!name || phone.length < 14 || !city || bill < 50) {
+                        if (formAlert) {
+                            formAlert.textContent = 'Por favor, preencha todos os campos obrigatórios corretamente.';
+                            formAlert.className = 'mb-5 p-4 rounded-xl text-sm font-medium bg-red-50 text-red-700 border border-red-200 block';
+                        }
+                        return;
+                    }
+
+                    if (formAlert) {
+                        formAlert.className = 'hidden';
+                    }
+
+                    const estAnnual = formatBRL(bill * DISCOUNT_RATE * 12);
+                    const formattedBill = formatBRL(bill);
+
+                    const message = `Olá! Vim pela página da *Conexão iGreen* e gostaria de simular minha economia:\n\n` +
+                        `*Nome:* ${name}\n` +
+                        `*WhatsApp:* ${phone}\n` +
+                        `*Cidade/UF:* ${city}\n` +
+                        `*Perfil:* ${type}\n` +
+                        `*Conta Média:* ${formattedBill}/mês\n` +
+                        `*Economia Anual Estimada (10%):* ~${estAnnual}`;
+
+                    const whatsappURL = `https://wa.me/5561992226076?text=${encodeURIComponent(message)}`;
+                    window.open(whatsappURL, '_blank', 'noopener,noreferrer');
+                });
+            }
+
+            // Inicializa a calculadora com o valor padrão
+            updateCalculator(500);
+        });
+    </script>
+</body>
+</html>
